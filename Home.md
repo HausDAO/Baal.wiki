@@ -1,10 +1,11 @@
-Big Baaling WiKi!
-
 ## Contracts
 
-- **Loot (template)**
-- **Baal (template)**
-- **BaalSummoner (factory)**
-- **MultiSend**
-- **TributeEscrow**
-- **Poster**
+- Baal.sol
+- LootERC20.sol
+
+### Tools
+
+- Poster.sol
+- RageQuitBank.sol
+- ShamanMinter.sol
+- [TributeEscrow.sol](https://github.com/HausDAO/Baal/wiki/TributeEscrow)
