@@ -44,7 +44,7 @@ function submitTributeProposal(
 ## Takeaways
 
 - Nice to have these trusted proposal type contracts. We can be 100% sure of what this proposal is doing.
-- Our UI will need to enforce that the account making the tribute needs to approve TributeEscrow to spend the erc20.
+- Our UI needs to enforce that the account making the tribute needs to approve `TributeEscrow` to spend the ERC-20.
 - If the account making the tribute were to transfer the tokens out before the proposal is processed, the proposal will fail on execution. 
 
 ## Resources
