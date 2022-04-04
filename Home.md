@@ -8,4 +8,4 @@
 - Poster.sol
 - RageQuitBank.sol
 - ShamanMinter.sol
-- [TributeEscrow.sol](https://github.com/HausDAO/Baal/wiki/TributeEscrow)
+- TributeEscrow.sol
