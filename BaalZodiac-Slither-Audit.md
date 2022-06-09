@@ -1,3 +1,5 @@
+This content has been moved to [Slither Baal Checklist](https://github.com/HausDAO/daohaus-monorepo/wiki/Slither-Baal-Checklist). Additional changes should be made to that document
+
 Summary
  - [arbitrary-send](#arbitrary-send) (1 results) (High)
  - [name-reused](#name-reused) (4 results) (High)
